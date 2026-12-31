@@ -807,7 +807,7 @@ button {
   }
 }
 
-@media (max-height: 560px) {
+@media (max-height: 560px) and (pointer: coarse) {
   .app-shell[data-screen="drive"] .touch-controls {
     display: grid;
   }
