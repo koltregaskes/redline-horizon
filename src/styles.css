@@ -806,3 +806,9 @@ button {
     max-width: calc(100vw - 28px);
   }
 }
+
+@media (max-height: 560px) {
+  .app-shell[data-screen="drive"] .touch-controls {
+    display: grid;
+  }
+}
